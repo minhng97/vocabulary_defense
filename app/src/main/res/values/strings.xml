@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Vocabulary Defense</string>
+    <string name="channel_words">Nhắc từ vựng</string>
+    <string name="channel_words_desc">Mỗi giờ nhắc lần lượt 1 từ trong List đang học</string>
+</resources>

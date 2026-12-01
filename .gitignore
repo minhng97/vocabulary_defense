@@ -1,0 +1,27 @@
+# Gradle / build
+.gradle/
+build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Android Studio
+*.iml
+.idea/
+local.properties
+
+# File khoa ky app (KHONG dua len GitHub)
+*.jks
+*.keystore
+keystore.properties
+
+# Ban build
+*.apk
+*.aab
+*.ap_
+
+# He thong
+.DS_Store
+Thumbs.db
+*.log
